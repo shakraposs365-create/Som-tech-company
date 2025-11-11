@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SOM-TECH | Alaabo Celis Tayo Leh</title>
+  <meta
+    name="description"
+    content="SOM-TECH waxay bixisaa alaabo celis ah oo tayo sare leh: laptops, iPhones, saacad smart iyo qalab kale qiimo jaban."
+  />
+  <meta
+    name="keywords"
+    content="SOM-TECH, laptop, iPhone, smartwatch, airpods, alaab celis, Somalia tech"
+  />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #ff5722;
+      color: #fff;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 2.2rem;
+      font-weight: 700;
+    }
+
+    nav {
+      display: flex;
+      gap: 12px;
+      padding: 8px 0;
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+      background: #fff;
+      justify-content: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      padding: 10px 12px;
+      text-decoration: none;
+      color: #222;
+      font-weight: 600;
+      text-transform: capitalize;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      background: #f2f2f2;
+      border-radius: 6px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(255, 87, 34, 0.3);
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .image-container {
+      position: relative;
+      cursor: pointer;
+      text-align: center;
+      transition: transform 0.3s;
+      flex: 0 0 240px;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 150px;
+      border-radius: 10px;
+      object-fit: cover;
+      transition: transform 0.3s, filter 0.3s;
+    }
+
+    .image-container:hover img {
+      transform: scale(1.05);
+      filter: brightness(1.1);
+    }
+
+    .text-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      font-size: 1.05rem;
+      border-radius: 0 0 10px 10px;
+      padding: 5px 0;
+    }
+
+    /* Sub-gallery */
+    .sub-gallery {
+      display: none;
+      margin-top: 15px;
+      text-align: center;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .sub-gallery .item {
+      display: inline-block;
+      background: #fff;
+      border-radius: 10px;
+      padding: 8px;
+      margin: 6px;
+      width: 140px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      vertical-align: top;
+    }
+
+    .sub-gallery img {
+      width: 100px;
+      height: 100px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .sub-gallery h3 {
+      font-size: 0.9rem;
+      color: #ff5722;
+      margin: 6px 0 4px;
+    }
+
+    .sub-gallery p {
+      font-size: 0.8rem;
+      color: #333;
+      line-height: 1.3;
+      margin: 0;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    footer {
+      text-align: center;
+      color: #666;
+      margin-top: 40px;
+      padding-bottom: 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .image-container {
+        flex: 1 1 100%;
+      }
+
+      main {
+        margin: 20px;
+        padding: 20px;
+      }
+
+      nav {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>SOM-TECH COMPANY</header>
+  <nav>
+    <a href="#section-laptop">Laptop</a>
+    <a href="#section-iphone">iPhones</a>
+    <a href="#section-watch">Watches</a>
+    <a href="#section-air">Air-Pods</a>
+  </nav>
+
+  <main>
+    <p style="text-align:center; font-size:1.2rem;">
+      🛍️ Ku soo dhowow <strong>SOM-TECH</strong> — halka aad ka heli karto alaabo celis ah oo tayo sare leh iyo qiimo jaban.
+    </p>
+
+    <!-- Laptop Section -->
+    <section id="section-laptop" class="gallery">
+      <div class="image-container" onclick="toggleSub('laptop')">
+        <img src="https://i.postimg.cc/kGCRn4Fd/IMG-20251110-WA0008.jpg" alt="Laptop" />
+        <div class="text-overlay">💻 Laptop — $1,749 - $3,499</div>
+      </div>
+
+      <div id="laptop" class="sub-gallery">
+        <div class="item">
+          <img src="https://i.postimg.cc/yYDkSx7g/IMG-20251110-WA0000.jpg" alt="Razer Blade 18" />
+          <h3>Razer Blade 18 (2025)</h3>
+          <p>
+            RAM: 64 GB DDR5<br />
+            GPU: RTX 5090 Laptop<br />
+            Price: USD $3,499.99
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="https://i.postimg.cc/DyS8b07S/IMG-20251110-WA0001.jpg" alt="ASUS ROG Zephyrus G14" />
+          <h3>ASUS ROG Zephyrus G14 (2025)</h3>
+          <p>
+            RAM: 32 GB DDR5<br />
+            GPU: RTX 5080 Laptop<br />
+            Price: USD $2,099.99
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="https://i.postimg.cc/yYDkSx7g/IMG-20251110-WA0000.jpg" alt="Lenovo Legion 7i" />
+          <h3>Lenovo Legion 7i Gen 10 (2025)</h3>
+          <p>
+            RAM: 32 GB DDR5<br />
+            GPU: RTX 5070 Laptop<br />
+            Price: USD $1,749
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- iPhone Section -->
+    <section id="section-iphone" class="gallery">
+      <div class="image-container" onclick="toggleSub('iphone')">
+        <img src="https://i.postimg.cc/prv52TYP/IMG-20251110-WA0006.jpg" alt="iPhone" />
+        <div class="text-overlay">📱 iPhone 17 — $1,505</div>
+      </div>
+
+      <div id="iphone" class="sub-gallery">
+        <div class="item">
+          <img src="https://i.postimg.cc/W1xd6k21/IMG-20251110-WA0012.jpg" alt="iPhone 16 Pro Max" />
+          <h3>iPhone 16 Pro Max (2024)</h3>
+          <p>
+            RAM: 8 GB<br />
+            GPU: Apple A18 Pro (6-core graphics)<br />
+            Price: USD $1,199
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="https://i.postimg.cc/L8GJB1H4/IMG-20251110-WA0010.jpg" alt="iPhone 17 Pro" />
+          <h3>iPhone 17 Pro (2025)</h3>
+          <p>
+            RAM: 8 GB<br />
+            GPU: Apple A19 Pro (5-core graphics)<br />
+            Price: USD $1,099
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="https://i.postimg.cc/HkFr4ypH/IMG-20251110-WA0009.jpg" alt="iPhone 17 Pro Max" />
+          <h3>iPhone 17 Pro Max (2025)</h3>
+          <p>
+            RAM: 12 GB<br />
+            GPU: Apple A19 Pro (6-core graphics)<br />
+            Price: USD $1,199
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Watches Section -->
+    <section id="section-watch" class="gallery">
+      <div class="image-container" onclick="toggleSub('watch')">
+        <img src="https://i.postimg.cc/Bb3Pq6c3/IMG-20251110-WA0004.jpg" alt="Watch" />
+        <div class="text-overlay">⌚ Watches — $17</div>
+      </div>
+
+      <div id="watch" class="sub-gallery">
+        <div class="item">
+          <img src="https://i.postimg.cc/DZJ5pssv/IMG-20251110-WA0006.jpg" alt="Apple Watch Ultra 2" />
+          <h3>Apple Watch Ultra 2 (2024)</h3>
+          <p>
+            RAM: 1 GB<br />
+            Chip: Apple S9 SiP (6-core GPU)<br />
+            Price: USD $799
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="https://i.postimg.cc/bJDLVbbN/IMG-20251110-WA0007.jpg" alt="Apple Watch SE 2" />
+          <h3>Apple Watch SE 2 (2023)</h3>
+          <p>
+            RAM: 1 GB<br />
+            Chip: Apple S8 SiP (4-core GPU)<br />
+            Price: USD $249
+          </p>
+        </div>
+
+        <div class="item">
+          <img src="https://i.postimg.cc/DZJ5pss3/IMG-20251110-WA0008.jpg" alt="Apple Watch Series 9" />
+          <h3>Apple Watch Series 9 (2024)</h3>
+          <p>
+            RAM: 1 GB<br />
+            Chip: Apple S9 SiP (5-core GPU)<br />
+            Price: USD $399
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Air-Phones Section -->
+    <section id="section-air" class="gallery">
+      <div class="image-container" onclick="toggleSub('air')">
+        <img src="https://i.postimg.cc/XqWBVJcJ/IMG-20251110-WA0005.jpg" alt="Air-Phones" />
+        <div class="text-overlay">🎧 Air-Phones — $8.5</div>
+      </div>
+
+      <div id="air" class="sub-gallery">
+        <div class="item">
+          <img src="https://i.postimg.cc/Y00DHVTV/IMG-20251110-WA0004.jpg" alt="Air phone 1" />
+       <H3> A.3rd Generation]</h3>
+
+<p>Chip = H1 chip. <br> price : USD ~$179.</p>
+	   </div>
+        <div class="item">
+          <img src="https://i.postimg.cc/900ghSsK/IMG-20251110-WA0003.jpg" alt="Air phone 2 jale" />
+       <h3> Apple AirPods Max</h3>
+
+<p>Chip = H1 chip (all of them). <br> price : USD ~$549
+	   </div>
+        <div class="item">
+          <img src="https://i.postimg.cc/VvvZ8T2R/IMG-20251110-WA0005.jpg" alt="Air phone 3" />
+       <h3> Apple AirPods Pro </h3>
+
+<p>Chip = H1 chip (all-0f them ).  <BR>price : USD ~$500
+	   </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2025 SOM-TECH. Xuquuqda oo dhan way dhowrsan tahay.</footer>
+
+  <script>
+    function toggleSub(id) {
+      const target = document.getElementById(id);
+      document.querySelectorAll(".sub-gallery").forEach((g) => {
+        if (g !== target) g.style.display = "none";
+      });
+      target.style.display = target.style.display === "block" ? "none" : "block";
+    }
+
+    // Marka nav link la dhufto, fur sub-gallery qaybtaas isla markaana smooth scroll samee
+    document.querySelectorAll("nav a").forEach((link) => {
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        const targetId = link.getAttribute("href").substring(1); // sida 'section-laptop'
+        const section = document.getElementById(targetId);
+        if (section) {
+          section.scrollIntoView({ behavior: "smooth" });
+        }
+
+        // Sub-gallery id-ga waa 'laptop', 'iphone', iwm
+        const subGalleryId = targetId.replace("section-", "");
+        const subGallery = document.getElementById(subGalleryId);
+
+        if (!subGallery) return;
+
+        // Qari dhamaan sub-gallery-ga kale
+        document.querySelectorAll(".sub-gallery").forEach((g) => {
+          if (g !== subGallery) g.style.display = "none";
+        });
+
+        // Fur sub-gallery-ga hadda la rabo
+        subGallery.style.display = "block";
+      });
+    });
+  </script>
+</body>
+</html>
